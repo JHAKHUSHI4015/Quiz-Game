@@ -1,0 +1,180 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: #121212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    color: #fff;
+}
+
+/* App Container */
+.app-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Main Quiz Container */
+.quiz-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #1e1e1e;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    padding: 50px 30px;
+    width: 400px;
+}
+
+/* Header Section */
+.header h1 {
+    font-size: 36px;
+    color: #5208e6;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #b0bec5;
+}
+
+/* Category Buttons */
+.category-selection {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.category-button {
+    background-color: #5208e6;
+    color: white;
+    padding: 18px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    width: 100%;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.category-button:hover {
+    background-color: #e64a19;
+    transform: translateY(-3px);
+}
+
+.category-button:active {
+    transform: translateY(2px);
+}
+
+/* Quiz Section */
+.quiz-section {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+}
+
+.question-container h2 {
+    font-size: 24px;
+    color: #5208e6;
+    margin-bottom: 20px;
+}
+
+#options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#options-container button {
+    background-color: #4caf50;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+#options-container button:hover {
+    background-color: #388e3c;
+    transform: translateY(-3px);
+}
+
+#options-container button:active {
+    transform: translateY(2px);
+}
+
+/* Footer (Next Button) */
+.footer {
+    margin-top: 30px;
+}
+
+#next-btn {
+    background-color: #ff9800;
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    width: 50%;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+#next-btn:hover {
+    background-color: #fb8c00;
+    transform: translateY(-3px);
+}
+
+#next-btn:active {
+    transform: translateY(2px);
+}
+
+/* Result Section */
+.result-section {
+    text-align: center;
+    color: #ff7043;
+}
+
+.result-section h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.result-section button {
+    background-color: #ff9800;
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.result-section button:hover {
+    background-color: #fb8c00;
+    transform: translateY(-3px);
+}
+
+.result-section button:active {
+    transform: translateY(2px);
+}
